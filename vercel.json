@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/send-birthday-email",
+      "schedule": "0 0 13 10 *"
+    }
+  ]
+}
